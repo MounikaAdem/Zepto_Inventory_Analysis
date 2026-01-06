@@ -95,3 +95,13 @@ Highlighted misaligned pricing strategies
 Identified categories for inventory expansion
 
 Highlighted pricing correction opportunities
+
+💡 Key Insights & Findings
+
+High discounts do not always guarantee availability
+
+Several categories suffer from stock-discount misalignment
+
+Certain categories show consistent revenue leakage
+
+High-value categories with stock pressure should be expanded first
